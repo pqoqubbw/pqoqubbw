@@ -1,5 +1,5 @@
 hey, i'm dmytro ⸺ a design engineer.
-currently, i'm part of the team at [mintlify](https://www.mintlify.com/) . i'm also the creator of [lucide-animated](https://lucide-animated.com/).
+currently, unemployed. i'm also the creator of [lucide-animated](https://lucide-animated.com/) and [zriz](https://zriz.dev/docs/introduction).
 
 i care about the craft and building things that feel right for the person on the other side of the screen. my focus is on bridging the gap between design and code by obsessing over the fine details — ensuring every pixel and interaction feels intentional, from smooth motion to accessibility.
 
